@@ -242,6 +242,51 @@ details{border-bottom:1px solid var(--line);padding:12px 0}
 summary{cursor:pointer;font-weight:600;font-size:17px;min-height:30px}
 details p{color:var(--dim);margin:8px 0 0}
 /* fiesta */
+
+.hud{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;margin:-6px 0 10px}
+.hb2{background:rgba(2,8,20,.7);border:1px solid var(--line);border-radius:12px;padding:6px 12px;text-align:center;min-width:92px}
+.hb2 small{display:block;font-size:10px;letter-spacing:1px;color:var(--dim)}
+.hb2 b{font-family:Fraunces,serif;font-size:22px;color:var(--glow);font-variant-numeric:tabular-nums}.hb2 b.pt{color:var(--coral)}
+.hmid{text-align:center}.hmid small{color:var(--dim);font-size:12px}
+.sqs{display:flex;gap:5px;justify-content:center;margin-bottom:4px}
+.sqs i{width:16px;height:16px;border-radius:4px;background:rgba(255,255,255,.1);border:1px solid var(--line)}
+.sqs i.on{background:var(--tc);box-shadow:0 0 10px var(--tc)}.sqs i.now{border-color:var(--coral);animation:blink 1.2s infinite}
+.tit{margin:0 0 4px}
+.fz{align-items:center;flex-wrap:nowrap}
+.fin2{flex:1;display:flex;flex-direction:column;gap:5px}.fin2 input{flex:none}
+.fin2 .tbar{margin:0;height:6px}.fin2 .tbar span{display:none}
+.tnum{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-family:Fraunces,serif;font-weight:800;font-size:20px;border:2px solid var(--glow);color:var(--glow);font-variant-numeric:tabular-nums}
+.tnum.hot{border-color:var(--coral);color:var(--coral);animation:blink .5s infinite}
+@media(max-width:480px){.fz{flex-wrap:wrap}.tnum{width:44px;height:44px}}
+.redvig{position:fixed;inset:0;z-index:20;pointer-events:none;opacity:0;box-shadow:inset 0 0 120px 30px rgba(255,40,60,.9);transition:opacity .15s}
+.nudge{animation:nudge .3s}@keyframes nudge{30%{transform:translateX(-4px)}70%{transform:translateX(3px)}}
+.sink{position:fixed;inset:0;z-index:25;overflow:hidden;opacity:0;transition:opacity .35s;background:linear-gradient(180deg,rgba(6,22,48,.94),rgba(1,4,12,.985))}
+.sink.on{opacity:1}.sink.out{opacity:0;transition:opacity .45s}
+.col{position:absolute;left:0;right:0;top:12vh;height:4000px;will-change:transform}
+.tl{position:absolute;left:30%;right:6%;border-top:2px dashed var(--tc,#5ff2e0);opacity:.75}
+.tl span{position:absolute;right:0;top:-22px;font-size:12px;letter-spacing:1px;color:var(--tc,#5ff2e0);font-weight:700}
+.tl.s{border-top:1px solid rgba(255,255,255,.25)}.tl.s span{left:0;right:auto;color:var(--dim)}
+.mk{position:absolute;font-size:12px;color:rgba(200,225,255,.55);font-style:italic}.mk.l{left:4%}.mk.r{right:4%;text-align:right}
+.cap{position:absolute;left:50%;top:-34px;transform:translate(-50%,0);padding:10px 22px;border-radius:14px;background:rgba(8,20,44,.95);border:2px solid var(--tc);box-shadow:0 0 30px var(--tc);white-space:nowrap;font-family:Fraunces,serif;font-size:clamp(18px,4vw,26px);text-transform:capitalize;z-index:2}
+.cap.land{animation:land .5s cubic-bezier(.2,1.6,.4,1)}@keyframes land{40%{scale:1.18}100%{scale:1}}
+.bb{position:absolute;border-radius:50%;border:1.5px solid rgba(210,255,255,.8);animation:bub 1.4s ease-out forwards}@keyframes bub{to{transform:translateY(-160px) scale(1.4);opacity:0}}
+.sres{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.85);opacity:0;text-align:center;width:min(560px,92vw);padding:26px;border-radius:24px;background:rgba(5,14,32,.94);border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6);transition:opacity .4s,transform .5s cubic-bezier(.2,1.4,.4,1);pointer-events:none}
+.sres.on{opacity:1;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
+.sres .ico{font-size:64px;line-height:1;filter:drop-shadow(0 0 22px var(--tc));animation:pearl .8s cubic-bezier(.2,1.6,.4,1) both}
+.sres .tn{font-family:Fraunces,serif;font-weight:800;font-size:clamp(30px,6vw,44px);letter-spacing:3px;margin-top:6px;text-shadow:0 0 24px var(--tc)}
+.sres .aw{font-family:Fraunces,serif;font-size:24px;margin:10px 0 4px;text-transform:capitalize}
+.sres .gl{font-size:18px}.sres .fl{color:var(--dim);margin:8px 0 14px}
+.sres .big0{font-family:Fraunces,serif;font-weight:800;font-size:clamp(30px,7vw,52px);letter-spacing:4px;color:var(--coral)}
+.desc{background:transparent;border:2px solid var(--tc,#5ff2e0);color:var(--ink);padding:0 30px;font-weight:700;letter-spacing:2px;min-height:52px;box-shadow:0 0 18px var(--tc);animation:pulse 2.4s infinite}
+.desc:hover{background:rgba(95,242,224,.1)}
+.bigpts{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.bigpts b{font-family:Fraunces,serif;font-weight:800;font-size:clamp(64px,13vw,110px);line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.bigpts span{color:var(--dim)}.bigpts em{font-style:normal;color:var(--glow);font-weight:700}
+.bell{width:100%;height:150px;margin-top:14px}.beat{color:var(--glow);font-weight:700;letter-spacing:.5px;margin:4px 0 0}
+.h2s{font-size:20px!important;margin-top:24px!important;color:var(--ink)!important;text-shadow:none!important}
+.dlog{width:100%;height:auto;margin-top:8px}.dlog .dl{stroke-dasharray:400;stroke-dashoffset:400;animation:dl 1s forwards}@keyframes dl{to{stroke-dashoffset:0}}
+.leg{list-style:none;padding:0;margin:10px 0;display:grid;gap:6px}.leg li{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;padding:6px 10px;border-radius:10px;background:rgba(2,8,20,.5)}
+.leg li span:first-child{min-width:120px;font-weight:700;font-variant-numeric:tabular-nums}
+
 .pufc{width:220px;height:220px;display:block;margin:0 auto;filter:drop-shadow(0 12px 22px rgba(0,0,0,.4))}
 .topic{position:fixed;inset:0;z-index:35;display:grid;place-items:center;pointer-events:none;background:radial-gradient(circle,rgba(4,12,28,.75),rgba(4,12,28,.2) 70%);animation:tfade .3s both}
 .topic .tb{text-align:center;padding:26px 34px;border-radius:24px;background:rgba(6,18,40,.92);border:2px solid var(--glow);box-shadow:0 0 60px rgba(95,242,224,.45);animation:tpop .55s cubic-bezier(.2,1.5,.4,1) both;max-width:90vw}
@@ -321,13 +366,23 @@ function sugerir(v,l){const n=norm(v);if(n.length<3)return[];
   return Object.keys(l).map(k=>{const kk=norm(k);let d=lev(kk,n);if(kk.startsWith(n.slice(0,3)))d-=1;return[pretty(k),d]})
    .filter(x=>x[1]<=Math.max(1,Math.floor(n.length/3))).sort((a,b)=>a[1]-b[1]).slice(0,3).map(x=>x[0])}
 const catIdx=w=>BANCO.findIndex(b=>norm(b.q).includes(norm(w)));
+
+/* preguntas con condición: "que empiece por…", generadas de las listas grandes */
+const BASE_N=BANCO.length;
+(function(){const bases=[[12,"Di una ciudad o pueblo de España que empiece por "],[50,"Di un Pokémon que empiece por "],[51,"Di una película que empiece por "],[52,"Di un país que empiece por "],[53,"Di una capital que empiece por "],[43,"Di un videojuego que empiece por "],[0,"Di un animal marino que empiece por "],[1,"Di una fruta que empiece por "],[8,"Di una profesión que empiece por "],[18,"Di un ave que empiece por "],[6,"Di un deporte que empiece por "],[3,"Di un instrumento musical que empiece por "],[9,"Di una verdura que empiece por "],[42,"Di una parte del cuerpo que empiece por "]];
+ for(const [ci,q] of bases){if(!BANCO[ci])continue;const by={};for(const k in BANCO[ci].a){const L=norm(k)[0];if(!L)continue;(by[L]=by[L]||{})[k]=BANCO[ci].a[k]}
+  for(const L of "abcdefghijlmnoprstvz"){const g=by[L];if(!g||Object.keys(g).length<12)continue;const s=Object.values(g).reduce((a,b)=>a+b,0),a={};for(const k in g)a[k]=+(g[k]/s*100).toFixed(3);BANCO.push({q:q+L.toUpperCase(),a})}}})();
+const LETRAS=BANCO.map((_,i)=>i).slice(BASE_N),BASES=BANCO.map((_,i)=>i).slice(0,BASE_N);
+const azarCat=()=>Math.random()<.3&&LETRAS.length?LETRAS[Math.floor(Math.random()*LETRAS.length)]:BASES[Math.floor(Math.random()*BASES.length)];
 /* ---------- fechas ---------- */
 const hoy=new Date();
 const dkey=d=>`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;
 const HOY=dkey(hoy);
 const dnum=d=>Math.floor((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(2026,0,1))/864e5)+1;
 function orderFor(k){let seed=[...k].reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,7);const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
-  const [y,m,d]=k.split('-').map(Number),n=new Date(y,m-1,d)<new Date(2026,11,5)?35:BANCO.length;
+  const [y,m,d]=k.split('-').map(Number),dt=new Date(y,m-1,d);
+  if(dt>=new Date(2026,11,6)){const b=BASES.map(i=>[i,rnd()]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]).slice(0,5),l=LETRAS.map(i=>[i,rnd()]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]).slice(0,2);return [b[0],l[0],b[1],b[2],l[1],b[3],b[4]]}
+  const n=dt<new Date(2026,11,5)?35:54;
   return BANCO.slice(0,n).map((_,i)=>[i,rnd()]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]).slice(0,7)}
 /* ---------- ajustes, sonido, stats ---------- */
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -471,27 +526,40 @@ function intro(){
   <div class="row" style="margin-top:22px"><button class="big" id="go">Sumergirse</button><button class="ghost" data-go="faq">Cómo se juega</button></div></div>`,()=>{
     $("go").onclick=()=>{st.start=true;guardar();pregunta()}});
 }
+/* ---------- criaturas, puntos y marcas de profundidad ---------- */
+const CRIA=[["Plancton","🦠","Hay mucho océano por debajo."],["Banco de peces","🐟","Nadas con el grupo."],["Calamar","🦑","Poco común. ¡Buena pesca!"],["Pulpo abisal","🐙","Por debajo de la termoclina. Muy fino."],["Ballena","🐋","Casi nadie llega a estas aguas."],["Leviatán","🐉","Una respuesta de leyenda."]];
+const PTS=[10,20,30,60,100,150],PERLA_PTS=100;
+const pts=r=>r.p==null?0:PTS[tier(r.p).i]+(r.perla?PERLA_PTS:0);
+const puntos=rs=>rs.reduce((a,r)=>a+(r.pts!=null?r.pts:pts(r)),0);
+const MARCAS=[[30,"la luz empieza a apagarse"],[100,"el azul se vuelve más oscuro"],[200,"aquí deja de llegar casi toda la luz del sol"],[332,"récord de buceo con botella: 332 m"],[500,"los cachalotes cazan por aquí"],[700,"límite de los submarinos militares"],[1000,"zona de medianoche: oscuridad total"],[1500,"los rapes encienden su farolillo"],[2000,"territorio del calamar gigante"],[2500,"la presión aplastaría un coche"],[3000,"los cachalotes llegan hasta aquí"],[3800,"aquí descansa el Titanic"],[4000,"empieza la zona abisal"],[5000,"profundidad media del océano"],[6000,"comienza la fosa hadal"],[8848,"aquí cabría el Everest entero"],[10935,"Abismo Challenger, el fondo de las Marianas"]];
+const tierM=i=>i===0?0:metros(TIERS[i-1][0]);
 function pregunta(){
   INF=null;
   if(st.res.length>=SES.order.length)return final();
-  const n=st.res.length;
-  ronda(`<div class="meta"><span>${esc(SES.titulo)}</span><span>${fmt(total())} m</span></div>${SES.reto?`<p class="small" id="mini">${miniReto()}</p>`:""}${dots()}<div class="qn">Pregunta ${n+1} de ${SES.order.length}</div>`);
+  ronda(hud(SES.titulo));
+}
+function hud(titulo){
+  const n=INF?INF.res.length:st.res.length,N=INF?0:SES.order.length,p=INF?puntos(INF.res):puntos(st.res);
+  const sq=INF?`<div class="oxy" id="oxy">${oxy()}</div>`:`<div class="sqs">${SES.order.map((_,k)=>{const r=st.res[k];return `<i class="${r?"on":k===n?"now":""}" style="${r?`--tc:${r.p==null?"var(--coral)":r.perla?"var(--gold)":tier(r.p).c}`:""}"></i>`}).join("")}</div>`;
+  return `<div class="hud"><div class="hb2"><small>PROFUNDIDAD</small><b>${fmt(depthVal())} m</b></div><div class="hmid">${sq}<small>${INF?"Ronda "+(INF.ronda):"Pregunta "+(n+1)+" de "+N}</small></div><div class="hb2"><small>PUNTOS</small><b class="pt">${fmt(p)}</b></div></div>
+  ${SES&&SES.reto?`<p class="small" id="mini">${miniReto()}</p>`:""}<p class="small tit">${esc(titulo)}</p>`;
 }
 function ronda(head){
   locked=false;lastSug=null;clearInterval(timer);
   const tsec=(SES&&SES.tiempo!=null)?SES.tiempo:CFG.tiempo,P=BANCO[curQ()],T=tsec*1000;
-  const words=P.q.split(" ").map((w,j)=>`<span style="animation-delay:${.15+j*.06}s">${esc(w)}</span>`).join(" ");
+  const words=P.q.split(" ").map((w,j)=>`<span style="animation-delay:${.15+j*.05}s">${esc(w)}</span>`).join(" ");
   show(`${head}<h1 id="q">${words}</h1>
-   ${T?`<div class="tbar"><i id="tb"></i><span id="tt2">${tsec}</span></div>`:""}
-   <form id="f" autocomplete="off"><input id="a" placeholder="Tu respuesta…" aria-label="Tu respuesta" autocapitalize="off" spellcheck="false"><button class="go" type="submit">Bajar</button></form>
-   <p class="hint" id="hint">Una palabra o nombre.${T?` Tienes ${tsec} segundos.`:""}</p><div id="res"></div>`,()=>{
+   <form id="f" autocomplete="off" class="fz">${T?`<span class="tnum" id="tt2">${tsec}</span>`:""}<div class="fin2"><input id="a" placeholder="Escribe tu respuesta…" aria-label="Tu respuesta" autocapitalize="off" spellcheck="false">${T?`<div class="tbar"><i id="tb"></i></div>`:""}</div><button class="go" type="submit">Soltar</button></form>
+   <p class="hint" id="hint">Una palabra o nombre. Cuanto más rara, más hondo.</p><div id="res"></div>`,()=>{
     $("a").focus({preventScroll:true});$("f").onsubmit=e=>{e.preventDefault();responder(false)};
-    if(!T)return;deadline=Date.now()+T;let lastS=-1;
+    $("a").addEventListener("input",()=>{const h=$("hint");if(h&&h.querySelector(".err"))h.innerHTML="Una palabra o nombre. Cuanto más rara, más hondo."});
+    if(!T)return;deadline=Date.now()+T;let lastS=-1;const vg=document.createElement("div");vg.className="redvig";vg.id="redvig";document.body.appendChild(vg);
     timer=setInterval(()=>{const left=Math.max(0,deadline-Date.now()),s=Math.ceil(left/1000),tb=$("tb");
-      if(!tb){clearInterval(timer);return}
-      tb.style.width=(left/T*100)+"%";tb.className=s<=5?"hot":s<=10?"warm":"";$("tt2").textContent=s;
+      if(!tb){clearInterval(timer);vg.remove();return}
+      tb.style.width=(left/T*100)+"%";tb.className=s<=5?"hot":s<=10?"warm":"";$("tt2").textContent=s;$("tt2").className="tnum"+(s<=5?" hot":"");
+      vg.style.opacity=s<=5?(.35+.25*Math.sin(Date.now()/120)):0;
       if(s!==lastS&&s<=5&&s>0)snd("tick");lastS=s;
-      if(left===0){clearInterval(timer);responder(true)}},100);
+      if(left===0){clearInterval(timer);vg.remove();responder(true)}},80);
   });
 }
 function responder(timeout){
@@ -499,73 +567,99 @@ function responder(timeout){
   if(!v&&!timeout){inp.classList.remove("shake");void inp.offsetWidth;inp.classList.add("shake");return}
   if(v&&lastSug&&lastSug.v===norm(v)&&lastSug.k&&!timeout){inp.value=lastSug.k;lastSug=null;return responder(false)}
   const ci=curQ(),P=BANCO[ci],k=v?buscar(v,P.a):null;
-  if(v&&!k&&!timeout){inp.classList.remove("shake");void inp.offsetWidth;inp.classList.add("shake");snd("bad");vib(40);
+  if(v&&!k&&!timeout){snd("bad");vib(30);inp.classList.remove("nudge");void inp.offsetWidth;inp.classList.add("nudge");
     const hn=$("hint"),sg=sugerir(v,P.a);lastSug=sg.length?{v:norm(v),k:sg[0]}:null;
-    hn.innerHTML=`<span class="err">«${esc(v)}» no vale.</span>`+(sg.length?` ¿Quisiste decir…?<span class="sug">${sg.map((x,i)=>`<button type="button" data-k="${esc(x)}" class="${i===0?"top":""}" style="animation-delay:${i*.06}s">${esc(x)}${i===0?" ↵":""}</button>`).join("")}</span>${sg.length?`<div class="small">Pulsa Intro para usar «${esc(sg[0])}».</div>`:""}`:` Prueba otra.`);
+    hn.innerHTML=`<span class="err">«${esc(v)}» no está en la lista, prueba otra.</span>`+(sg.length?` ¿Quisiste decir <span class="sug">${sg.map((x,i)=>`<button type="button" data-k="${esc(x)}" class="${i===0?"top":""}" style="animation-delay:${i*.06}s">${esc(x)}${i===0?" ↵":""}</button>`).join("")}</span>?`:"");
     hn.querySelectorAll(".sug button").forEach(b=>b.onclick=()=>{inp.value=b.dataset.k;responder(false)});
     inp.focus();return}
-  locked=true;lastSug=null;clearInterval(timer);if(v)burst(inp);
+  locked=true;lastSug=null;clearInterval(timer);const vg=$("redvig");vg&&vg.remove();if(v)burst(inp);
   const oldD=depthVal();
   let r;if(k){const p=P.a[k],perla=k===perlaDe(ci);r={r:pretty(k),m:metros(p)+(perla?PERLA_BONUS:0),p,perla}}else r={r:v||"—",m:0,p:null,to:true};
+  r.pts=pts(r);
   const T=tier(r.p);let fin,btn;
-  if(INF){INF.res.push({q:P.q,...r});INF.m+=r.m;INF.ronda++;if(r.m===0||(T.i===0&&!r.perla))INF.vidas--;fin=INF.vidas<=0;btn=fin?"Ver resultado":"Siguiente ronda"}
-  else{st.res.push(r);guardar();fin=st.res.length>=SES.order.length;btn=fin?"Ver mi profundidad":"Siguiente pregunta"}
+  if(INF){INF.res.push({q:P.q,...r});INF.m+=r.m;INF.ronda++;if(r.m===0||(T.i===0&&!r.perla))INF.vidas--;fin=INF.vidas<=0;btn=fin?"Ver resultado":"Bajar"}
+  else{st.res.push(r);guardar();fin=st.res.length>=SES.order.length;btn=fin?"Ver mi inmersión":"Bajar"}
   anotar(r,P.q);
   inp.disabled=true;$("f").querySelector("button").disabled=true;
-  const tc=r.perla?"#ffd36b":T?T.c:"#ff7a5c";
-  const verd=r.to?"¡Se acabó el tiempo!":r.perla?"¡Has encontrado la perla de esta pregunta! +500 m extra.":["Respuesta muy popular.","Poco habitual, bien jugado.","Muy poca gente lo dice.","¡Épica! Pocos la sacan.","¡Legendaria! Casi nadie llega aquí.","¡Mítica! Eres un pez abisal."][T.i];
-  const extra=INF?(fin||r.m===0||(T&&T.i===0&&!r.perla)?`<div class="verdict no">Pierdes una bombona de oxígeno. Te quedan ${INF.vidas}.</div>`:""):(SES.online?`<div id="otx" data-q="${st.res.length-1}">${otros(st.res.length-1)}</div>`:"");
-  const mostrar=()=>{
-    $("res").innerHTML=`<div class="res" style="--tc:${tc}"><span class="sonar"></span><div class="ans">${esc(r.r)}</div>
-      ${T?`<span class="tier t${T.i}" style="--tc:${T.c}">${T.e} ${T.n}</span>`:""}${r.perla?`<span class="tier perla">🦪 La perla</span>`:""}
-      <div class="gain ${T?"":"no"}" id="gn" style="color:${tc}">+0 m</div><div class="verdict">${verd}${r.p!=null?` Lo dice aprox. el ${fmt(r.p)}% de la gente.`:""}</div>
-      <div class="tiers">${TIERS.map((t,i)=>`<i class="${T&&T.i===i?"on":""}" style="--tc:${t[2]}" title="${t[1]}"></i>`).join("")}</div><div class="barl"><span>Común</span><span>Mítica</span></div>
-      ${extra}<button class="next" id="sig">${btn} ↵</button></div>`;
-    countTo($("gn"),0,r.m,1100,x=>"+"+fmt(x)+" m");
-    if(INF){const o=$("oxy");if(o)o.innerHTML=oxy()}else{const d=document.querySelectorAll(".dots i");d.forEach((x,i)=>x.className=i<st.res.length?"on":"")}
-    const go=()=>{if(INF){fin?finInf():rondaInf()}else pregunta()};
-    $("sig").onclick=go;setTimeout(()=>{const s=$("sig");s&&s.focus({preventScroll:true})},50);
-  };
-  bajar(oldD,depthVal(),T,r,mostrar);
+  const go=()=>{if(INF){fin?finInf():rondaInf()}else pregunta()};
+  hundir(oldD,r,T,btn,go,INF&&(r.m===0||(T&&T.i===0&&!r.perla))?`Pierdes una bombona de oxígeno. Te quedan ${INF.vidas}.`:"");
 }
-function bajar(from,to,T,r,done){
-  const card=document.querySelector("#stage .card");gauge();
-  snd("blub");
-  if(reduce){done();if(r.perla)snd("pearl");return}
-  const c=r.perla?"#ffd36b":T?T.c:"#ff7a5c",dur=r.m>0?Math.min(3400,1500+r.m*1.5):1100;
-  const ov=document.createElement("div");ov.className="dive";ov.style.setProperty("--tc",c);
-  let streaks="";if(r.m>0)for(let i=0;i<34;i++)streaks+=`<i style="left:${Math.random()*100}%;animation-duration:${.35+Math.random()*.5}s;animation-delay:${-Math.random()}s;height:${40+Math.random()*120}px"></i>`;
-  ov.innerHTML=`<div class="streaks">${streaks}</div><div class="dc">
-    <div class="dl">${r.m>0?"Descendiendo…":"Sin tiempo"}</div>
-    <div class="dn" id="dn">${fmt(from)} m</div>
-    ${r.m>0?`<div class="dg" style="color:${c}">↓ +<span id="dg">0</span> m</div>`:`<div class="dg no">Te quedas donde estás</div>`}
-    <div id="dtier"></div></div>`;
-  document.body.appendChild(ov);card&&card.classList.add("dim");
-  requestAnimationFrame(()=>ov.classList.add("on"));
-  if(r.m>0){countTo($("dn"),from,to,dur,x=>fmt(x)+" m");countTo($("dg"),0,r.m,dur,x=>fmt(x));
-    const iv=setInterval(()=>snd("tick"),Math.max(90,dur/18));setTimeout(()=>clearInterval(iv),dur-200)}
-  else{snd("bad");vib([60,40,60])}
-  setTimeout(()=>{const dt=$("dtier");if(!dt)return;
-    if(r.perla){dt.innerHTML=`<div class="pearlbig">🦪</div><span class="tier perla">¡LA PERLA!</span>`;snd("pearl");vib([40,40,40,40,120]);destello("#ffd36b")}
-    else if(T){dt.innerHTML=`<span class="tier t${T.i}" style="--tc:${T.c}">${T.e} ${T.n}</span>`;if(T.i>=3){snd("win");destello(T.c);vib([30,40,30])}else if(T.i>=2){snd("sonar");vib(30)}else snd("deep")}
-  },r.m>0?dur-150:200);
-  const hold=r.perla?1500:T&&T.i>=2?900:500;
-  setTimeout(()=>{ov.classList.add("out");card&&card.classList.remove("dim");done();setTimeout(()=>ov.remove(),600)},dur+hold);
+/* la cápsula con tu respuesta se hunde entre las líneas de cada nivel */
+function hundir(from,r,T,btn,go,extra){
+  gauge();snd("blub");
+  const card=document.querySelector("#stage .card");card&&card.classList.add("dim");
+  const c=r.perla?"#ffd36b":T?T.c:"#ff7a5c";
+  const ov=document.createElement("div");ov.className="sink";ov.style.setProperty("--tc",c);
+  const H=innerHeight,PX=Math.max(1.6,H/420);/* píxeles por metro */
+  const lines=TIERS.map((t,i)=>{const m=tierM(i);return i?`<div class="tl" style="top:${m*PX}px;--tc:${t[2]}"><span>${CRIA[i][1]} ${CRIA[i][0].toUpperCase()} · ${PTS[i]}</span></div>`:""}).join("");
+  const marks=MARCAS.filter(([m])=>m>from&&m<from+1600).map(([m,t],i)=>`<div class="mk l" style="top:${(m-from)*PX}px">— ${esc(t)}</div>`).join("");
+  const target=r.m*PX;
+  ov.innerHTML=`<div class="col" id="col"><div class="tl s" style="top:0"><span>${fmt(from)} m</span></div>${lines}${marks}<div class="cap" id="cap"><b>«${esc(r.r)}»</b></div><div id="bubs"></div></div>
+   <div class="sres" id="sres"></div>`;
+  document.body.appendChild(ov);requestAnimationFrame(()=>ov.classList.add("on"));
+  const col=$("col"),cap=$("cap"),dur=reduce?1:(r.m>0?Math.min(3800,1400+r.m*2.2):900);
+  let t0=null,lastB=0;
+  const step=ts=>{if(!document.body.contains(ov))return;if(t0==null)t0=ts;const p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3),y=target*e;
+    cap.style.transform=`translate(-50%,${y}px) rotate(${Math.sin(ts/180)*3*(1-p)}deg)`;col.style.transform=`translateY(${Math.min(0,H*.42-y)}px)`;
+    if(ts-lastB>90&&p<1&&r.m>0){lastB=ts;const b=document.createElement("i");b.className="bb";b.style.left=(48+Math.random()*4)+"%";b.style.top=(y-10)+"px";b.style.width=b.style.height=(4+Math.random()*8)+"px";$("bubs").appendChild(b);setTimeout(()=>b.remove(),1400)}
+    if(p<1)requestAnimationFrame(step);else aterriza()};
+  if(r.m>0){const iv=setInterval(()=>snd("tick"),Math.max(110,dur/16));setTimeout(()=>clearInterval(iv),dur-150)}
+  requestAnimationFrame(step);
+  function aterriza(){
+    cap.classList.add("land");
+    const fl=r.to?"Nada ha picado":r.perla?"¡Has encontrado la perla!":CRIA[T.i][2];
+    if(r.to){snd("bad");vib([60,40,60])}else if(r.perla){snd("pearl");vib([40,40,40,40,120]);destello("#ffd36b")}else if(T.i>=3){snd("win");destello(T.c);vib([30,40,30])}else if(T.i>=2){snd("sonar");vib(30)}else snd("deep");
+    setTimeout(()=>{
+      $("sres").innerHTML=r.to?`<div class="big0">NADA HA PICADO</div><p>Se acabó el tiempo. Te quedas a ${fmt(from)} m.</p>${extra?`<p class="no">${extra}</p>`:""}<button class="desc" id="dsc">${btn} ▼</button>`
+       :`<div class="ico">${r.perla?"🦪":CRIA[T.i][1]}</div><div class="tn" style="color:${c}">${r.perla?"LA PERLA":CRIA[T.i][0].toUpperCase()}</div>
+         <div class="tsub"><span class="tchip" style="--tc:${T.c}">${T.e} ${T.n}</span></div>
+         <div class="aw">«${esc(r.r)}»</div><div class="gl"><b style="color:${c}">+${r.pts} PTS</b> · baja ${fmt(r.m)} m</div>
+         <p class="fl">${esc(fl)}${r.p!=null?` Lo dice aprox. el ${fmt(r.p)}% de la gente.`:""}</p>${extra?`<p class="no">${extra}</p>`:""}
+         ${SES&&SES.online?"":""}<button class="desc" id="dsc">${btn} ▼</button>`;
+      $("sres").classList.add("on");const d=$("dsc");d.focus({preventScroll:true});
+      const fin=()=>{ov.classList.add("out");card&&card.classList.remove("dim");setTimeout(()=>ov.remove(),450);go()};
+      d.onclick=fin;
+    },r.to?200:450);
+  }
 }
 function rango(t){return t>5500?["Habitante de la fosa","Has llegado donde no llega nadie."]:t>4000?["Rape abisal","Brillas en la oscuridad."]:t>2500?["Calamar gigante","Profundo y escurridizo."]:t>1000?["Buceador crepuscular","Vas pillando el truco."]:["Bañista de superficie","La próxima, más hondo."]}
-function tabla(rs,qs){return `<table class="sum">${rs.map((r,k)=>`<tr style="animation-delay:${.4+Math.min(k,12)*.08}s"><td>${esc(qs[k])}<small>${esc(r.r)}${r.perla?" · 🦪 perla":""}</small></td><td style="color:${r.perla?"var(--gold)":r.p==null?"var(--coral)":tier(r.p).c}">${emo(r)} ${fmt(r.m)} m</td></tr>`).join("")}</table>`}
+function tabla(rs,qs){return `<table class="sum">${rs.map((r,k)=>`<tr style="animation-delay:${.4+Math.min(k,12)*.08}s"><td>${esc(qs[k])}<small>${esc(r.r)}${r.perla?" · 🦪 perla":""}</small></td><td style="color:${r.perla?"var(--gold)":r.p==null?"var(--coral)":tier(r.p).c}">${emo(r)} ${fmt(r.m)} m · ${r.pts!=null?r.pts:pts(r)} pts</td></tr>`).join("")}</table>`}
+/* campana: compara con tus partidas anteriores (o una estimación si aún no hay) */
+function campana(score,hist){
+  const own=hist.length>=3,vals=own?hist:[];const mean=own?vals.reduce((a,b)=>a+b,0)/vals.length:220,sd=own?Math.max(25,Math.sqrt(vals.reduce((a,b)=>a+(b-mean)**2,0)/vals.length)):90;
+  const W=520,Hh=150,mx=Math.max(mean+3*sd,score*1.15),X=v=>v/mx*W,pdf=x=>Math.exp(-((x-mean)**2)/(2*sd*sd));
+  let d=`M0 ${Hh}`;for(let i=0;i<=80;i++){const x=mx*i/80;d+=` L${X(x).toFixed(1)} ${(Hh-10-pdf(x)*(Hh-30)).toFixed(1)}`}d+=` L${W} ${Hh} Z`;
+  const z=(score-mean)/sd,cdf=1/(1+Math.exp(-1.702*z)),pc=Math.round(cdf*100);
+  return {svg:`<svg viewBox="0 0 ${W} ${Hh+18}" class="bell" preserveAspectRatio="none"><defs><linearGradient id="bg1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5ff2e0" stop-opacity=".45"/><stop offset="1" stop-color="#5ff2e0" stop-opacity="0"/></linearGradient></defs><path d="${d}" fill="url(#bg1)" stroke="#5ff2e0" stroke-width="2"/><line x1="${X(score)}" x2="${X(score)}" y1="8" y2="${Hh}" stroke="#ff7a5c" stroke-width="3"/><circle cx="${X(score)}" cy="${Hh-10-pdf(score)*(Hh-30)}" r="6" fill="#ff7a5c"/>${[0,.25,.5,.75,1].map(f=>`<text x="${f*W}" y="${Hh+15}" fill="#9db2d3" font-size="11" text-anchor="${f===0?"start":f===1?"end":"middle"}">${Math.round(mx*f)}</text>`).join("")}</svg>`,
+    txt:own?`Mejor que el ${pc}% de tus partidas anteriores`:`Mejor que aprox. el ${pc}% de jugadores (estimación)`}
+}
+function diario(rs){
+  const W=520,Hh=200,mx=Math.max(1000,...rs.map(r=>r.m)),n=rs.length,gap=W/(n+1);
+  const grid=TIERS.map((t,i)=>i?`<line x1="0" x2="${W}" y1="${20+tierM(i)/mx*(Hh-30)}" y2="${20+tierM(i)/mx*(Hh-30)}" stroke="${t[2]}" stroke-opacity=".25" stroke-dasharray="4 4"/>`:"").join("");
+  const bars=rs.map((r,i)=>{const x=gap*(i+1),y=20+r.m/mx*(Hh-30),c=r.p==null?"#ff7a5c":r.perla?"#ffd36b":tier(r.p).c;return `<line x1="${x}" x2="${x}" y1="20" y2="${y}" stroke="${c}" stroke-width="3" class="dl" style="animation-delay:${.3+i*.12}s"/><circle cx="${x}" cy="20" r="5" fill="none" stroke="#9db2d3"/><text x="${x}" y="${Math.min(Hh+12,y+18)}" fill="${c}" font-size="15" text-anchor="middle">${r.p==null?"✕":r.perla?"🦪":CRIA[tier(r.p).i][1]}</text><text x="${x}" y="${Hh+28}" fill="#9db2d3" font-size="11" text-anchor="middle">${i+1}</text>`}).join("");
+  return `<svg viewBox="0 0 ${W} ${Hh+34}" class="dlog">${grid}${bars}</svg>`;
+}
+function leyenda(){return `<ul class="leg">${TIERS.map((t,i)=>`<li><span style="color:${t[2]}">${CRIA[i][1]} ${i<5?fmt(tierM(i))+"–"+fmt(tierM(i+1)-1):fmt(tierM(i))+"+"} m</span><b>${CRIA[i][0]}</b> <span class="small">${t[1]} · ${PTS[i]} pts · ${CRIA[i][2]}</span></li>`).join("")}</ul>`}
 function final(){
   if(SES.reto){view="party";return pintarSala()}
-  const t=total(),[rk,sub]=rango(t);
+  const t=total(),p=puntos(st.res),[rk,sub]=rango(t);
+  const hist=LS.get("abismo-pts-hist",[]);const cb=campana(p,hist);
+  if(!st.done){st.done=true;guardar();hist.push(p);LS.set("abismo-pts-hist",hist.slice(-200))}
   if(SES.tipo==="diaria")cerrarDia(t);setTimeout(()=>snd("win"),500);
   const qs=SES.order.map(i=>BANCO[i].q);
-  show(`<div class="fin"><p class="small">${esc(SES.titulo)} · completada</p><h2 id="tt">0 m</h2><p class="rank">${rk}</p><p class="small">${sub}</p>
-  ${SES.tipo==="diaria"?statsHTML():""}${tabla(st.res,qs)}
+  show(`<div class="fin"><p class="small">${esc(SES.titulo)} · inmersión completada</p>
+  <div class="bigpts"><b id="tt">0</b><span>puntos</span><em>−${fmt(t)} m</em></div><p class="rank">${rk}</p><p class="small">${sub}</p>
+  ${cb.svg}<p class="beat">${cb.txt}</p>
+  <h2 class="h2s">Diario de inmersión</h2>${diario(st.res)}
+  ${tabla(st.res,qs)}
+  <h2 class="h2s">La lectura</h2>${leyenda()}
+  ${SES.tipo==="diaria"?statsHTML():""}
   <div class="row"><button class="share" id="cp">Copiar resultado</button>
   ${SES.tipo==="diaria"?`<span class="small" id="cpm">Vuelve mañana para otra inmersión.</span>`:`<button class="ghost" id="rp">Repetir</button><button class="ghost" data-go="${SES.tipo==="pack"?"packs":"archivo"}">Volver</button><span class="small" id="cpm"></span>`}</div>
-  <p class="small" style="margin-top:18px">Copia tu resultado y compáralo con tus amigos, o retadlos en <a href="#" data-go="party" style="color:var(--glow)">Jugar con amigos</a>.</p></div>`,()=>{
-    countTo($("tt"),0,t,1800,x=>fmt(x)+" m");
-    $("cp").onclick=async()=>{const txt=`Abismo · ${SES.titulo} · ${fmt(t)} m\n${st.res.map(emo).join("")}\n${rk}`;
+  <p class="small" style="margin-top:18px">Compara con tus amigos o retadlos en <a href="#" data-go="party" style="color:var(--glow)">Jugar con amigos</a>.</p></div>`,()=>{
+    countTo($("tt"),0,p,1800,x=>fmt(x));
+    setTimeout(()=>{depthTarget=0;toast("🚤 Vuelves a la superficie")},2600);
+    $("cp").onclick=async()=>{const txt=`Abismo · ${SES.titulo}\n${fmt(p)} pts · ${fmt(t)} m\n${st.res.map(emo).join("")}\n${rk}`;
       try{await navigator.clipboard.writeText(txt);$("cpm").textContent="¡Copiado!"}catch(e){$("cpm").textContent=txt}};
     $("rp")&&($("rp").onclick=()=>{st={start:true,res:[]};guardar();gauge();pregunta()});
   });
@@ -580,9 +674,8 @@ function infinito(){
   <div class="row" style="margin-top:20px"><button class="big" id="gi">Empezar</button></div></div>`,()=>{$("gi").onclick=()=>{INF={m:0,ronda:1,vidas:3,res:[],usadas:[],cat:-1};rondaInf()}});
 }
 function rondaInf(){
-  let pool=BANCO.map((_,i)=>i).filter(i=>!INF.usadas.includes(i));if(!pool.length){INF.usadas=[];pool=BANCO.map((_,i)=>i)}
-  INF.cat=pool[Math.floor(Math.random()*pool.length)];INF.usadas.push(INF.cat);
-  ronda(`<div class="meta"><span>Ilimitado · ronda ${INF.ronda}</span><span>${fmt(INF.m)} m</span></div><div class="oxy" id="oxy">${oxy()}</div><div class="qn">Ronda ${INF.ronda}</div>`);
+  let c,n=0;do{c=azarCat();n++}while(INF.usadas.includes(c)&&n<40);INF.cat=c;INF.usadas.push(c);if(INF.usadas.length>150)INF.usadas=[];
+  ronda(hud("Ilimitado"));
 }
 function finInf(){
   const t=INF.m,rec=t>stats.inf;if(rec){stats.inf=t;saveStats()}
@@ -740,7 +833,7 @@ function cargarPeer(){if(peerLib)return peerLib;peerLib=new Promise((ok,ko)=>{if
 const clon=o=>JSON.parse(JSON.stringify(o));
 const cfgS=()=>Object.assign({},CFG0,(sala&&sala.cfg)||{});
 const mecha=()=>{const c=cfgS();return Date.now()+(c.tmin+Math.random()*Math.max(0,c.tmax-c.tmin))*1000};
-function poolTema(t){if(t==="todas")return BANCO.map((_,i)=>i);const p=PACKS.find(x=>x.id===t);return p?[...new Set(p.q.map(catIdx).filter(i=>i>=0))]:BANCO.map((_,i)=>i)}
+function poolTema(t){if(t==="todas")return [...BASES,...BASES,...LETRAS.filter((_,i)=>i%2===0)];const p=PACKS.find(x=>x.id===t);return p?[...new Set(p.q.map(catIdx).filter(i=>i>=0))]:BANCO.map((_,i)=>i)}
 function nuevaCat(prev){const c=cfgS();if(c.cat!=="azar")return +c.cat;const pool=poolTema(c.tema);let x;let n=0;do{x=pool[Math.floor(Math.random()*pool.length)];n++}while(x===prev&&pool.length>1&&n<20);return x}
 const sigTurno=(s,from)=>{const v=s.vivos,i=v.indexOf(from);return v[(i+1)%v.length]};
 function enviarTodos(m){for(const c of conns)if(c.open)try{c.send(m)}catch(e){}}
@@ -882,7 +975,7 @@ const logLi=l=>{if(l.boom)return `<li class="ko">💥 ${esc(nm(l.id))}: ¡explot
 function cfgForm(){const c=cfgS(),d=!isHost?"disabled":"";
   const sel=(id,l,opts,v)=>`<label class="cf"><span>${l}</span><select id="${id}" ${d}>${opts.map(([a,b])=>`<option value="${a}" ${String(v)===String(a)?"selected":""}>${b}</option>`).join("")}</select></label>`;
   const temas=[["todas","Todas las categorías"],...PACKS.map(p=>[p.id,p.e+" "+p.n])];
-  if(sala.modo==="pez")return `<div class="cfg">${sel("cvid","Vidas",[[1,"1 vida"],[2,"2 vidas"],[3,"3 vidas"],[5,"5 vidas"]],c.vidas)}${sel("ctmin","Mecha mínima",[[5,"5 s"],[10,"10 s"],[15,"15 s"],[20,"20 s"]],c.tmin)}${sel("ctmax","Mecha máxima",[[15,"15 s"],[20,"20 s"],[30,"30 s"],[45,"45 s"],[60,"60 s"]],c.tmax)}${sel("crst","Al pasar, mínimo",[[3,"3 s"],[5,"5 s"],[8,"8 s"],[12,"12 s"]],c.reset)}${sel("ctema","Temática",temas,c.tema)}${sel("ccat","Categoría",[["azar","Al azar"],...BANCO.map((b,i)=>[i,b.q.replace(/^Di (un |una |algo que |algo |una cosa que )?/i,"")])],c.cat)}${sel("crep","Repetir palabras",[["false","No"],["true","Sí"]],c.repetir)}</div>`;
+  if(sala.modo==="pez")return `<div class="cfg">${sel("cvid","Vidas",[[1,"1 vida"],[2,"2 vidas"],[3,"3 vidas"],[5,"5 vidas"]],c.vidas)}${sel("ctmin","Mecha mínima",[[5,"5 s"],[10,"10 s"],[15,"15 s"],[20,"20 s"]],c.tmin)}${sel("ctmax","Mecha máxima",[[15,"15 s"],[20,"20 s"],[30,"30 s"],[45,"45 s"],[60,"60 s"]],c.tmax)}${sel("crst","Al pasar, mínimo",[[3,"3 s"],[5,"5 s"],[8,"8 s"],[12,"12 s"]],c.reset)}${sel("ctema","Temática",temas,c.tema)}${sel("ccat","Categoría",[["azar","Al azar"],...BANCO.slice(0,BASE_N).map((b,i)=>[i,b.q.replace(/^Di (un |una |algo que |algo |una cosa que )?/i,"")])],c.cat)}${sel("crep","Repetir palabras",[["false","No"],["true","Sí"]],c.repetir)}</div>`;
   return `<div class="cfg">${sel("cpre","Preguntas",[[3,"3"],[5,"5"],[7,"7"],[10,"10"],[15,"15"],[20,"20"]],c.preguntas)}${sel("ctiem","Tiempo por pregunta",[[10,"10 s"],[20,"20 s"],[30,"30 s"],[45,"45 s"],[60,"60 s"],[0,"Sin límite"]],c.tiempo)}${sel("ctema","Temática",temas,c.tema)}</div>`}
 function bindCfg(){if(!isHost)return;const map={cvid:["vidas",Number],ctmin:["tmin",Number],ctmax:["tmax",Number],crst:["reset",Number],ctema:["tema",String],ccat:["cat",v=>v==="azar"?"azar":Number(v)],crep:["repetir",v=>v==="true"],cpre:["preguntas",Number],ctiem:["tiempo",Number]};
   for(const id in map){const el=$(id);if(el)el.onchange=()=>{const s=clon(sala);s.cfg=Object.assign({},CFG0,s.cfg);s.cfg[map[id][0]]=map[id][1](el.value);if(s.cfg.tmin>s.cfg.tmax)s.cfg.tmax=s.cfg.tmin;escribir(s)}}}
